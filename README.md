@@ -1,76 +1,111 @@
 # BOM-Practice
 
-A simple Bill of Materials (BOM) practice project designed to manage and organize product/component details efficiently.
+A full-stack Bill of Materials (BOM) Practice project for managing components, materials, quantities, and related data efficiently.
 
-## 📌 Features
-- Add BOM items
-- Store component details
-- Manage quantity and pricing
-- Calculate total cost
-- Simple and easy-to-use interface
+## 🚀 Project Overview
+This project is built to practice BOM (Bill of Materials) management with a separate frontend and backend architecture.
 
-## 🛠 Tech Stack
-- Python / Django *(edit if different)*
-- HTML, CSS
-- JavaScript
-- Database: SQLite / PostgreSQL *(edit if different)*
+Users can manage BOM items, track materials, and interact through a user-friendly interface.
+
+---
 
 ## 📂 Project Structure
+
 ```bash
 BOM-Practice/
-│── app/
-│── templates/
-│── static/
-│── db.sqlite3
-│── manage.py
-│── requirements.txt
+│── backend/          # Backend API and business logic
+│── frontend/my-app/  # Frontend user interface
 │── README.md
+│── backend api.txt   # API reference
 ```
 
-## 🚀 Installation
+---
 
-Clone the repository:
+## ✨ Features
+- Add BOM items
+- View BOM details
+- Manage quantities
+- API integration
+- Frontend + Backend architecture
+- Practice full-stack development
 
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- React.js
+- HTML
+- CSS
+- JavaScript
+
+### Backend
+- Node.js / Express *(edit if different)*
+
+### Tools
+- Git
+- GitHub
+
+---
+
+## ⚙️ Installation
+
+### Clone repository
 ```bash
 git clone https://github.com/Ay7753/BOM-Practice.git
 ```
 
-Go to the project directory:
-
+### Go to project folder
 ```bash
 cd BOM-Practice
 ```
 
-Install dependencies:
+---
 
+## Backend Setup
 ```bash
-pip install -r requirements.txt
+cd backend
+npm install
+npm start
 ```
 
-Run the server:
+---
 
+## Frontend Setup
 ```bash
-python manage.py runserver
+cd frontend/my-app
+npm install
+npm start
 ```
 
-## 📸 Usage
-- Open the application in your browser
-- Add BOM items
-- View total materials and cost calculation
+---
 
-## 🎯 Learning Objectives
+## 📌 API Documentation
+API details are available in:
+
+```bash
+backend api.txt
+```
+
+---
+
+## 🎯 Learning Goals
 This project was built to practice:
-- CRUD operations
-- Database management
-- Backend development
-- Project structure and GitHub workflow
+
+- Frontend development
+- Backend API development
+- Full-stack integration
+- Git & GitHub workflow
+- BOM system design
+
+---
 
 ## 🤝 Contributing
-Pull requests are welcome. For major changes, please open an issue first.
+Contributions are welcome. Feel free to fork this repo and improve it.
 
-## 📜 License
-This project is open-source and available under the MIT License.
+---
 
 ## 👨‍💻 Author
-**Ayush Kumar**  
+**Ayush Kumar**
+
 GitHub: https://github.com/Ay7753
