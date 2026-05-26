@@ -1,0 +1,328 @@
+Authentication & User Management
+
+
+POST
+apiuserlogin
+Login
+
+
+POST
+apiuserregister
+Register
+
+
+
+GET
+apiuserme
+Me
+
+
+
+POST
+apiuserlogout
+Logout
+
+
+
+POST
+apiuserread
+Read Users
+
+
+
+POST
+apiuserupdate{id}
+Update User Route
+
+
+
+POST
+apiuserchange-password
+Change Password
+
+
+
+POST
+apiuserforgot-password
+Forgot Password
+
+Product Items
+
+
+GET
+apiitems
+List Items
+
+
+
+GET
+apiitems{item_id}
+Get Item
+
+
+
+POST
+apiitemscreate
+Add Item
+
+
+
+POST
+apiitemsupdate{item_id}
+Update Item Route
+
+
+BOM (Bill of Materials)
+
+
+GET
+apibom
+List Bom
+
+
+
+GET
+apibom{item_id}
+List Bom By Item
+
+
+
+POST
+apibomcreate
+Add Bom
+
+
+
+POST
+apibomupdate{bom_id}
+Update Bom Route
+
+
+Raw Materials
+
+
+GET
+apimaterials
+List Materials
+
+
+
+POST
+apimaterialscreate
+Add Material
+
+
+
+POST
+apimaterialsupdate{material_id}
+Update Material Route
+
+
+Machines
+
+
+GET
+apimachines
+List Machines
+
+
+
+POST
+apimachinescreate
+Add Machine
+
+
+
+POST
+apimachinesupdate{machine_id}
+Update Machine Route
+
+
+
+GET
+apimachinescode{display_code}
+Get Machine By Code Endpoint
+
+
+Molds
+
+
+GET
+apimolds
+List Molds
+
+
+
+GET
+apimolds{mold_id}
+Get Mold
+
+
+
+POST
+apimoldscreate
+Add Mold
+
+
+
+POST
+apimoldsupdate{mold_id}
+Update Mold Route
+
+
+Mold-BOM Mapping
+
+
+GET
+apimold-bom
+List Mold Bom Mappings
+
+
+
+GET
+apimold-bommold{mold_id}
+List By Mold
+
+
+
+GET
+apimold-bombom{bom_id}
+List By Bom
+
+
+
+POST
+apimold-bomcreate
+Add Mold Bom Mapping
+
+
+
+POST
+apimold-bomdelete{mapping_id}
+Remove Mold Bom Mapping
+
+
+Machine-Mold Mapping
+
+
+GET
+apimachine-mold
+List Mappings
+
+
+
+GET
+apimachine-moldmachine{machine_id}
+List By Machine
+
+
+
+GET
+apimachine-moldmold{mold_id}
+List By Mold
+
+
+
+POST
+apimachine-moldcreate
+Add Mapping
+
+
+
+POST
+apimachine-moldupdate{mapping_id}
+Update Mapping
+
+
+Machine-BOM Mapping
+
+
+GET
+apimachine-bom
+List Mappings
+
+
+
+GET
+apimachine-bommachine-map{machine_map_id}
+List By Machine Map
+
+
+
+GET
+apimachine-bombom{bom_id}
+List By Bom
+
+
+
+POST
+apimachine-bomcreate
+Add Mapping
+
+
+
+POST
+apimachine-bomdelete{mapping_id}
+Remove Mapping
+
+
+Item-Machine Mapping
+
+
+GET
+apiitem-machine
+List Item Machine Mappings
+
+
+
+GET
+apiitem-machineitem{item_id}
+List By Item
+
+
+
+GET
+apiitem-machinemachine{machine_id}
+List By Machine
+
+
+
+GET
+apiitem-machinemold{mold_id}
+List By Mold
+
+
+
+POST
+apiitem-machinecreate
+Add Item Machine Mapping
+
+
+
+POST
+apiitem-machinedelete{mapping_id}
+Remove Item Machine Mapping
+
+
+Calculator
+
+
+POST
+apicalculatorrun
+Calculator Run
+
+
+Reports & Dashboard
+
+
+GET
+apireportsdashboard
+Dashboard
+
+
+Health
+
+
+GET
+
+Health Check
