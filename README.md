@@ -1,11 +1,20 @@
 # BOM-Practice
 
-A full-stack Bill of Materials (BOM) Practice project for managing components, materials, quantities, and related data efficiently.
+A full-stack **Bill of Materials (BOM) Management System** built to practice frontend and backend development.
 
-## 🚀 Project Overview
-This project is built to practice BOM (Bill of Materials) management with a separate frontend and backend architecture.
+This project allows users to manage BOM categories, items, users, and related services through a structured API and modern frontend interface.
 
-Users can manage BOM items, track materials, and interact through a user-friendly interface.
+---
+
+## 🚀 Features
+
+- User authentication
+- Category management
+- Item management
+- User management
+- API integration
+- Database storage
+- Full-stack architecture
 
 ---
 
@@ -13,34 +22,42 @@ Users can manage BOM items, track materials, and interact through a user-friendl
 
 ```bash
 BOM-Practice/
-│── backend/          # Backend API and business logic
-│── frontend/my-app/  # Frontend user interface
+│── backend/
+│   │── app/                # Backend application logic
+│   │── package.json
+│   │── requirements.txt
+│   │── test.db             # SQLite database
+│
+│── frontend/my-app/
+│   │── category/
+│   │── components/
+│   │── items/
+│   │── lib/
+│   │── login/
+│   │── services/
+│   │── users/
+│   │── layout.tsx
+│   │── page.tsx
+│   │── globals.css
+│
 │── README.md
-│── backend api.txt   # API reference
+│── backend api.txt
 ```
-
----
-
-## ✨ Features
-- Add BOM items
-- View BOM details
-- Manage quantities
-- API integration
-- Frontend + Backend architecture
-- Practice full-stack development
 
 ---
 
 ## 🛠 Tech Stack
 
 ### Frontend
+- Next.js
 - React.js
-- HTML
+- TypeScript
 - CSS
-- JavaScript
 
 ### Backend
-- Node.js / Express *(edit if different)*
+- Python
+- API framework
+- SQLite
 
 ### Tools
 - Git
@@ -51,11 +68,13 @@ BOM-Practice/
 ## ⚙️ Installation
 
 ### Clone repository
+
 ```bash
 git clone https://github.com/Ay7753/BOM-Practice.git
 ```
 
 ### Go to project folder
+
 ```bash
 cd BOM-Practice
 ```
@@ -63,49 +82,65 @@ cd BOM-Practice
 ---
 
 ## Backend Setup
+
 ```bash
 cd backend
-npm install
-npm start
+pip install -r requirements.txt
+python app.py
 ```
 
 ---
 
 ## Frontend Setup
+
 ```bash
 cd frontend/my-app
 npm install
-npm start
+npm run dev
 ```
 
 ---
 
-## 📌 API Documentation
-API details are available in:
+## 📌 Modules Included
 
-```bash
-backend api.txt
-```
+- **Login** → Authentication
+- **Category** → BOM categories
+- **Items** → Manage BOM items
+- **Users** → User management
+- **Components** → Reusable UI
+- **Services** → API calls
+- **Database** → SQLite storage
 
 ---
 
-## 🎯 Learning Goals
+## 🎯 Learning Objectives
+
 This project was built to practice:
 
-- Frontend development
-- Backend API development
-- Full-stack integration
-- Git & GitHub workflow
-- BOM system design
+- Full-stack development
+- API development
+- Database integration
+- Authentication
+- BOM management system
+- Next.js frontend development
 
 ---
 
-## 🤝 Contributing
-Contributions are welcome. Feel free to fork this repo and improve it.
+## ⚠️ Important
+
+`node_modules/` should not be uploaded to GitHub.
+
+Add this to `.gitignore`:
+
+```bash
+node_modules/
+.env
+__pycache__/
+```
 
 ---
 
 ## 👨‍💻 Author
-**Ayush Kumar**
 
+**Ayush Kumar**  
 GitHub: https://github.com/Ay7753
